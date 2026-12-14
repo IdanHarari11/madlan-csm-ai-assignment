@@ -27,7 +27,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # Local environment and keys
-.env*
 .dev.vars*
 *.pem
 
@@ -47,3 +46,4 @@ yarn-error.log*
 # Original local transfer notes
 /MADLAN_CODEX_HANDOFF.md
 /.vercel/
+config.bat

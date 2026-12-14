@@ -1,5 +1,7 @@
 """Execute the shipped SQL on real SQLite connections, including concurrent writes."""
 import sqlite3,tempfile,pathlib,concurrent.futures,json,time,unittest
+import utils.transport
+import utils.session
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 SQL='\n'.join(p.read_text() for p in sorted((ROOT/'drizzle').glob('*.sql')))
 NOW=1792900000000
